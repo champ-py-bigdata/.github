@@ -37,9 +37,9 @@
 
 ## 프로젝트 한눈에 보기
 
-| 프로젝트 | 한 줄 소개 | 주요 기술 | 상태 |
-|---|---|---|:---:|
-| [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) | 사주 기반 고민 상담 챗봇 | Django · LangGraph · OpenAI · pgvector | 진행 중 |
+| 프로젝트 | 한 줄 소개 | 상태 |
+|---|---|:---:|
+| [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) | 사주 기반 고민 상담 챗봇 | 진행 중 |
 
 <!--
 새 프로젝트를 추가할 때:
