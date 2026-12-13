@@ -46,14 +46,14 @@
 - **구성** 사주 엔진 · 멀티 에이전트 · 웹 상담 화면<br>
 - **기술** Django · LangGraph · OpenAI · PostgreSQL + pgvector
 
-**개발 단계**
+**📁 개발 단계**
 
 | 버전 | 참여 | 내용 |
 |:---:|---|---|
 | [`v1.0`](https://github.com/champ-py-bigdata/paljapick/tree/v1.0) | <a href="https://github.com/y5dmc-3x7tf">김도환</a> · <a href="https://github.com/ansehun11">안세훈</a> · <a href="https://github.com/idbswnd1000">이윤중</a> · <a href="https://github.com/syeonris72">장수연</a> | 사주 정보 등록, 카테고리별 상담, OpenAI 상담 답변 |
 | `main` | <a href="https://github.com/syeonris72">장수연</a> | 사주 엔진 · 멀티 에이전트 · RAG 구조로 재설계 |
 
-**핵심 기능**
+**📁 핵심 기능**
 
 - **사주 엔진**: 절기 · 네 기둥 · 신강약 · 대운은 코드로 계산하고, LLM은 해석만 담당
 - **멀티 에이전트**: Router → SajuAnalyst → Retriever → Counselor → Verifier (LangGraph)
