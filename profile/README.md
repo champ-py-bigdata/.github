@@ -53,26 +53,24 @@
 
 ### [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick)
 
-> 연애 · 금전 · 진로 · 건강 · 자아 · 마음 · 미래 · 결정 · 해석 중 상담 주제를 고르면, 내 사주를 바탕으로 상담해 주는 챗봇
+> 상담 주제를 고르면 내 사주를 바탕으로 고민을 상담해 주는 챗봇
 
-| 레포 | 구성 | 기술 |
-|:---:|:---:|:---:|
-| [paljapick](https://github.com/champ-py-bigdata/paljapick) | 사주 엔진 · 멀티 에이전트 · 웹 상담 화면 | Django · LangGraph · OpenAI · PostgreSQL + pgvector |
+**구성** 사주 엔진 · 멀티 에이전트 · 웹 상담 화면<br>
+**기술** Django · LangGraph · OpenAI · PostgreSQL + pgvector
 
 **개발 단계**
 
 | 단계 | 버전 | 참여 | 내용 |
 |---|:---:|---|---|
-| 1단계 · 팀 프로젝트 | [`v1.0`](https://github.com/champ-py-bigdata/paljapick/tree/v1.0)<br><sub>[원본 레포](https://github.com/y5dmc-3x7tf/paljapick-team2)</sub> | 김도환 · 안세훈 · 이윤중 · 장수연 | 사주 정보 등록, 카테고리별 상담 화면, OpenAI API 상담 답변 |
-| 2단계 · 고도화 | `main` | 장수연 | 사주 엔진 · 멀티 에이전트 · RAG 구조로 새로 설계해 개발 중 |
+| 1단계 · 팀 프로젝트 | [`v1.0`](https://github.com/champ-py-bigdata/paljapick/tree/v1.0)<br><sub>[원본 레포](https://github.com/y5dmc-3x7tf/paljapick-team2)</sub> | 김도환 · 안세훈 · 이윤중 · 장수연 | 사주 정보 등록, 카테고리별 상담, OpenAI 상담 답변 |
+| 2단계 · 고도화 | `main` | 장수연 | 사주 엔진 · 멀티 에이전트 · RAG 구조로 재설계 |
 
 **핵심 기능** (2단계 기준)
 
-- **계산은 코드로, 해석은 LLM으로**: 절기 · 네 기둥 · 신강약 · 대운은 순수 파이썬 사주 엔진이 계산하고, LLM은 그 결과를 해석만 합니다.
-- **멀티 에이전트**: Router → SajuAnalyst → Retriever → Counselor → Verifier로 이어지는 LangGraph 파이프라인
-- **RAG**: 직접 작성한 명리 지식 문서를 하이브리드 검색(키워드 + 벡터)으로 찾아 답변 근거로 사용
-- **근거 카드 · 스트리밍**: 답변에 쓴 사주 근거와 지식 출처를 카드로 보여 주고, 진행 단계와 답변을 실시간으로 표시
-- **화면 개편**: 디자인 토큰 기반의 새 홈 · 회원가입 · 명식표 · 상담 화면
+- **사주 엔진**: 절기 · 네 기둥 · 신강약 · 대운은 코드로 계산하고, LLM은 해석만 담당
+- **멀티 에이전트**: Router → SajuAnalyst → Retriever → Counselor → Verifier (LangGraph)
+- **RAG**: 명리 지식 문서를 하이브리드 검색(키워드 + 벡터)해 답변 근거로 사용
+- **근거 카드 · 스트리밍**: 사주 근거와 지식 출처를 카드로 보여 주고, 답변을 실시간 표시
 
 ---
 
