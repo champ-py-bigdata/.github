@@ -43,8 +43,8 @@
 
 > 상담 주제를 고르면 내 사주를 바탕으로 고민을 상담해 주는 챗봇 서비스
 
-- **구성** 사주 엔진 · 멀티 에이전트 · 웹 상담 화면<br>
-- **기술** Django · LangGraph · OpenAI · PostgreSQL + pgvector
+- **구성**: 사주 엔진 · 멀티 에이전트 · 웹 상담 화면<br>
+- **기술**: Django · LangGraph · OpenAI · PostgreSQL + pgvector
 
 **📁 개발 단계**
 
