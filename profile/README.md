@@ -64,11 +64,11 @@
 
 | 프로젝트 | 한 줄 소개 | 주요 기술 | 상태 |
 |---|---|---|---|
-| [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) | 내 사주를 바탕으로 고민을 상담해 주는 사주 상담 챗봇 | Django · OpenAI · LangGraph · RAG | 🚧 고도화 진행 중 |
+| [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) | 내 사주를 바탕으로 고민을 상담해 주는 사주 상담 챗봇 | Django · OpenAI · LangGraph · RAG | 고도화 진행 중 |
 
 <!--
 새 프로젝트를 추가할 때:
-1. 위 표에 한 줄을 추가합니다. (상태 예: ✅ 완료 / 🚧 진행 중 / 📦 보관)
+1. 위 표에 한 줄을 추가합니다. (상태 예: 완료 / 진행 중 / 보관)
 2. 아래 "프로젝트 소개"에 같은 형식으로 "### [서비스 이름](레포 링크) — 한 줄 제목" 섹션을 추가합니다.
 -->
 
