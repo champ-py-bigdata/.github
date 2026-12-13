@@ -4,17 +4,13 @@
 
 </div>
 
----
-
-## 과정 정보
+## ℹ️ 정보
 
 | 훈련기관 | 훈련유형 | 훈련기간 | NCS 직무 |
 |:---:|:---:|:---:|:---:|
-| 광운대학교 | 국가인적자원개발컨소시엄 | 2025.06.25 ~ 2025.08.27<br><sub>40일 · 320시간</sub> | 빅데이터분석 |
+| 광운대학교 | 국가인적자원개발컨소시엄 | 2025.06.25 ~ 2025.08.27 (40일 · 320시간) | 빅데이터분석 |
 
----
-
-## 팀원
+## 👥 팀원
 
 <div align="center">
 
@@ -29,13 +25,11 @@
 
 </div>
 
----
-
-## 프로젝트 한눈에 보기
+## 📍 프로젝트 개요
 
 | 프로젝트 | 한 줄 소개 | 상태 |
 |---|---|:---:|
-| [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) | 사주 기반 고민 상담 챗봇 | 진행 중 |
+| [paljapick](https://github.com/champ-py-bigdata/paljapick) | 사주 기반 고민 상담 챗봇 서비스 | 진행 중 |
 
 <!--
 새 프로젝트를 추가할 때:
@@ -43,34 +37,30 @@
 2. 아래 "프로젝트 소개"에 같은 형식으로 "### [서비스 이름](레포 링크)" 섹션을 추가합니다.
 -->
 
----
+## 📢 프로젝트 소개
 
-## 프로젝트 소개
+### [paljapick](https://github.com/champ-py-bigdata/paljapick)
 
-### [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick)
+> 상담 주제를 고르면 내 사주를 바탕으로 고민을 상담해 주는 챗봇 서비스
 
-> 상담 주제를 고르면 내 사주를 바탕으로 고민을 상담해 주는 챗봇
-
-**구성** 사주 엔진 · 멀티 에이전트 · 웹 상담 화면<br>
-**기술** Django · LangGraph · OpenAI · PostgreSQL + pgvector
+- **구성** 사주 엔진 · 멀티 에이전트 · 웹 상담 화면<br>
+- **기술** Django · LangGraph · OpenAI · PostgreSQL + pgvector
 
 **개발 단계**
 
-| 단계 | 버전 | 참여 | 내용 |
-|---|:---:|---|---|
-| 1단계 · 팀 프로젝트 | [`v1.0`](https://github.com/champ-py-bigdata/paljapick/tree/v1.0)<br><sub>[원본 레포](https://github.com/y5dmc-3x7tf/paljapick-team2)</sub> | 김도환 · 안세훈 · 이윤중 · 장수연 | 사주 정보 등록, 카테고리별 상담, OpenAI 상담 답변 |
-| 2단계 · 고도화 | `main` | 장수연 | 사주 엔진 · 멀티 에이전트 · RAG 구조로 재설계 |
+| 버전 | 참여 | 내용 |
+|:---:|---|---|
+| [`v1.0`](https://github.com/champ-py-bigdata/paljapick/tree/v1.0) | <a href="https://github.com/y5dmc-3x7tf">김도환</a> · <a href="https://github.com/ansehun11">안세훈</a> · <a href="https://github.com/idbswnd1000">이윤중</a> · <a href="https://github.com/syeonris72">장수연</a> | 사주 정보 등록, 카테고리별 상담, OpenAI 상담 답변 |
+| `main` | <a href="https://github.com/syeonris72">장수연</a> | 사주 엔진 · 멀티 에이전트 · RAG 구조로 재설계 |
 
-**핵심 기능** (2단계 기준)
+**핵심 기능**
 
 - **사주 엔진**: 절기 · 네 기둥 · 신강약 · 대운은 코드로 계산하고, LLM은 해석만 담당
 - **멀티 에이전트**: Router → SajuAnalyst → Retriever → Counselor → Verifier (LangGraph)
 - **RAG**: 명리 지식 문서를 하이브리드 검색(키워드 + 벡터)해 답변 근거로 사용
 - **근거 카드 · 스트리밍**: 사주 근거와 지식 출처를 카드로 보여 주고, 답변을 실시간 표시
 
----
-
-## 기술 스택
+## ⚒️ 기술 스택
 
 | 분야 | 기술 |
 |:---:|---|
