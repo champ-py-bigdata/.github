@@ -25,38 +25,24 @@
 
 ## 팀원
 
+<div align="center">
+
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/y5dmc-3x7tf">
-        <img src="https://github.com/y5dmc-3x7tf.png" width="100" alt="김도환"><br>
-        <b>김도환</b>
-      </a><br>
-      <sub>@y5dmc-3x7tf</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/ansehun11">
-        <img src="https://github.com/ansehun11.png" width="100" alt="안세훈"><br>
-        <b>안세훈</b>
-      </a><br>
-      <sub>@ansehun11</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/idbswnd1000">
-        <img src="https://github.com/idbswnd1000.png" width="100" alt="이윤중"><br>
-        <b>이윤중</b>
-      </a><br>
-      <sub>@idbswnd1000</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/syeonris72">
-        <img src="https://github.com/syeonris72.png" width="100" alt="장수연"><br>
-        <b>장수연</b>
-      </a><br>
-      <sub>@syeonris72</sub>
-    </td>
+    <td align="center" width="140"><a href="https://github.com/y5dmc-3x7tf"><img src="https://github.com/y5dmc-3x7tf.png?size=160" width="80" height="80" alt="김도환"></a></td>
+    <td align="center" width="140"><a href="https://github.com/ansehun11"><img src="https://github.com/ansehun11.png?size=160" width="80" height="80" alt="안세훈"></a></td>
+    <td align="center" width="140"><a href="https://github.com/idbswnd1000"><img src="https://github.com/idbswnd1000.png?size=160" width="80" height="80" alt="이윤중"></a></td>
+    <td align="center" width="140"><a href="https://github.com/syeonris72"><img src="https://github.com/syeonris72.png?size=160" width="80" height="80" alt="장수연"></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>김도환</b><br><sub><a href="https://github.com/y5dmc-3x7tf">@y5dmc-3x7tf</a></sub></td>
+    <td align="center" width="140"><b>안세훈</b><br><sub><a href="https://github.com/ansehun11">@ansehun11</a></sub></td>
+    <td align="center" width="140"><b>이윤중</b><br><sub><a href="https://github.com/idbswnd1000">@idbswnd1000</a></sub></td>
+    <td align="center" width="140"><b>장수연</b><br><sub><a href="https://github.com/syeonris72">@syeonris72</a></sub></td>
   </tr>
 </table>
+
+</div>
 
 ---
 
