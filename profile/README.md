@@ -64,19 +64,19 @@
 
 | 프로젝트 | 한 줄 소개 | 주요 기술 | 상태 |
 |---|---|---|---|
-| [paljapick](https://github.com/champ-py-bigdata/paljapick) | 내 사주를 바탕으로 고민을 상담해 주는 사주 상담 챗봇 | Django · OpenAI · LangGraph · RAG | 🚧 고도화 진행 중 |
+| [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) | 내 사주를 바탕으로 고민을 상담해 주는 사주 상담 챗봇 | Django · OpenAI · LangGraph · RAG | 🚧 고도화 진행 중 |
 
 <!--
 새 프로젝트를 추가할 때:
 1. 위 표에 한 줄을 추가합니다. (상태 예: ✅ 완료 / 🚧 진행 중 / 📦 보관)
-2. 아래 "📌 프로젝트 소개"에 같은 형식으로 "### [레포 이름](링크) — 한 줄 제목" 섹션을 추가합니다.
+2. 아래 "📌 프로젝트 소개"에 같은 형식으로 "### [서비스 이름](레포 링크) — 한 줄 제목" 섹션을 추가합니다.
 -->
 
 ---
 
 ## 📌 프로젝트 소개
 
-### [paljapick](https://github.com/champ-py-bigdata/paljapick) — 팔자픽: 사주 기반 고민 상담 챗봇
+### [팔자픽 (PaljaPick)](https://github.com/champ-py-bigdata/paljapick) — 사주 기반 고민 상담 챗봇
 
 > 연애 · 금전 · 진로 · 건강 · 자아 · 마음 · 미래 · 결정 · 해석 중 상담 주제를 고르면, 내 사주를 바탕으로 상담해 주는 챗봇
 
